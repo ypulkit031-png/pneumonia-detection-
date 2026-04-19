@@ -1,5 +1,6 @@
 chest_xray/
 *.h5
 *.hdf5
+*.pyc
 __pycache__/
 .DS_Store
